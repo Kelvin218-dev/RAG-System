@@ -1,0 +1,15 @@
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+.env*
+*.sqlite3
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+*.log
